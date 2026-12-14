@@ -1,0 +1,6 @@
+name = "mmu"
+version = "0.1.0"
+defaultTargets = ["Mmu"]
+
+[[lean_lib]]
+name = "Mmu"
